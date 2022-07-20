@@ -1,6 +1,6 @@
 net user 'usuario' /domain
 
-Where the SO was installed --> systeminfo | find "Install Date"
+Where the SO was installed? --> systeminfo | find "Install Date"
 
 WMIC 
 Serial number --> wmic bios get serialnumber 
