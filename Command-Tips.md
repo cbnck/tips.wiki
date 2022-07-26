@@ -22,3 +22,5 @@ Windows serial --> wmic path softwarelicensingservice get OA3xOriginalProductKey
 Manager --> compmgmt.msc
 
 Disk --> diskmgmt.msc
+
+Clean old credentials --> RunDll32.exe keymgr.dll,KRShowKeyMgr
