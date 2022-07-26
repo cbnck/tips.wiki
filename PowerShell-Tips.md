@@ -10,7 +10,13 @@ Welcome to the tips for POWERSHELL. After the arow is the command that you need 
 
 4-) Discovery the windows date instalation --> systeminfo | find "Install Date"
 
-5-)update owershell install the version 7 or higher --> https://aka.ms/PowerShell-Release?tag=v7.2.2
+WINDOWS UPDATE BY POWER SHELL
 
-6-)Install Azure modules --> Install-Module -Name Azure
-   and then --> Install-Module -Name Azure -AllowClobber
+1-)Install-Module PSWindowsUpdate | Type A and press Enter to confirm
+
+2-)Get-WindowsUpdate
+
+3-)Install-WindowsUpdate | Type A and press Enter to confirm
+ 
+OR AUTOMATICALLY Get-WindowsUpdate -AcceptAll -Install -AutoReboot
+
