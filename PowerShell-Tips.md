@@ -10,7 +10,7 @@ Welcome to the tips for POWERSHELL. After the arow is the command that you need 
 
 4-) Discovery the windows date instalation --> systeminfo | find "Install Date"
 
-WINDOWS UPDATE BY POWER SHELL
+:: WINDOWS UPDATE BY POWER SHELL ::
 
 1-)Install-Module PSWindowsUpdate | Type A and press Enter to confirm
 
